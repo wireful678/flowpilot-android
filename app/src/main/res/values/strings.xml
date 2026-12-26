@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FlowPilot</string>
+    <string name="notification_listener_label">FlowPilot Notification Triggers</string>
+    <string name="service_channel_name">Automation monitoring</string>
+    <string name="service_notification_title">FlowPilot is monitoring events</string>
+    <string name="service_notification_text">Configured automations are ready to run.</string>
+</resources>
